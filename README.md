@@ -27,7 +27,7 @@
 <h3 align="center">🐾 Huellitas — Gestión de albergues</h3>
 <a href="https://github.com/xBenyax/huellitas-albergues" target="_blank">
 <img
-  src="https://raw.githubusercontent.com/xBenyax/huellitas-albergues/main/screenshots/inicio.png"
+  src="https://raw.githubusercontent.com/xBenyax/huellitas-albergues/main/screenshots/gestion.png"
   width="700"
   alt="Huellitas - Sistema de gestión de albergues"
 >
